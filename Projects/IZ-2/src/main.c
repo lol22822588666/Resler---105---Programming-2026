@@ -29,7 +29,7 @@ static double eval_z(double x, double y) {
     return (x * x * y) / pow(diff, 0.25);
 }
 
-int main(void) {
+int main() {
     double a1 = -4.0;
     double b1 = 2.0;
     double h1 = 0.1;
